@@ -1,0 +1,15 @@
+OpenAI Codex
+Copyright 2025 OpenAI
+
+This project includes code derived from [Ratatui](https://github.com/ratatui/ratatui), licensed under the MIT license.
+Copyright (c) 2016-2022 Florian Dehau
+Copyright (c) 2023-2025 The Ratatui Developers
+
+Terminal Vibes
+Copyright 2026 Nathan Hekman
+
+The ocean renderer and terminal quadrant algorithm derive from OpenAI Codex,
+codex-rs/tui/src/recap at cc8ab2ea5654c15673ca3095fee461c88429a0c3,
+https://github.com/openai/codex/tree/rust-v0.180.0/codex-rs/tui/src/recap
+licensed under Apache-2.0. Original upstream notice retained above.
+Files with adapted source are identified in their headers.

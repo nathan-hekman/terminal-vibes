@@ -1,0 +1,17 @@
+[package]
+name = "terminal-vibes"
+version = "0.1.0"
+edition = "2024"
+rust-version = "1.94"
+license = "Apache-2.0"
+description = "An animated ocean for your shell and Terminal.app"
+repository = "https://github.com/nathan-hekman/terminal-vibes"
+
+[lib]
+crate-type = ["rlib", "staticlib"]
+
+[dependencies]
+libc = "0.2"
+
+[profile.release]
+strip = "debuginfo"
